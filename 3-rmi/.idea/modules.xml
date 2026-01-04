@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/3-rmi.iml" filepath="$PROJECT_DIR$/.idea/3-rmi.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RMIClient/RMIClient.iml" filepath="$PROJECT_DIR$/RMIClient/RMIClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RMIServer/RMIServer.iml" filepath="$PROJECT_DIR$/RMIServer/RMIServer.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RMISubtraction/RMISubtraction.iml" filepath="$PROJECT_DIR$/RMISubtraction/RMISubtraction.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RMISubtractionImpl/RMISubtractionImpl.iml" filepath="$PROJECT_DIR$/RMISubtractionImpl/RMISubtractionImpl.iml" />
+    </modules>
+  </component>
+</project>

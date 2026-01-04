@@ -16,16 +16,22 @@ import de.uni_potsdam.dams.subtraction.ISubtractionSessionFactory;
  * methods.
  */
 public class RmiClient {
-	// TODO: ...
+	private ISubtractionSessionFactory factory;
 
 	public RmiClient(String host, int port) throws RemoteException, NotBoundException {
-		// TODO: ...
+		java.rmi.registry.Registry registry = java.rmi.registry.LocateRegistry.getRegistry(host, port);
+
+		factory = (ISubtractionSessionFactory) registry.lookup("SubtractionSessionFactory");
 	}
 
 	public int computeResult(Collection<Integer> numbers) throws RemoteException {
-		// TODO: ...
+		ISubtractionSession session = factory.getSession();
 
-		return 0;
+		for (Integer number : numbers) {
+			session.subtract(number);
+		}
+
+		return session.getResult();
 	}
 
 	/**
